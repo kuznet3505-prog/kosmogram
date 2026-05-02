@@ -1,0 +1,9 @@
+{
+  "/_not-found/page": "app/_not-found/page.js",
+  "/chat/[id]/page": "app/chat/[id]/page.js",
+  "/settings/page": "app/settings/page.js",
+  "/premium/page": "app/premium/page.js",
+  "/profile/page": "app/profile/page.js",
+  "/page": "app/page.js",
+  "/lunes/page": "app/lunes/page.js"
+}
